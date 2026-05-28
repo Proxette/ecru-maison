@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#F4EEE6"/>
+      <stop offset="1" stop-color="#C4B8A8"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#bg)"/>
+  
+    <g transform="rotate(4.886424575001001 509.64411944150925 625)">
+      
+    <circle cx="291.0048713674769" cy="337.73431262234226" r="260"
+      fill="#f7f3ee" opacity="0.4" filter="url(#soft)"/>
+    <circle cx="741.8169392086564" cy="848.4388782642782" r="300"
+      fill="#b9ac9c" opacity="0.28" filter="url(#soft)"/>
+      <g filter="url(#soft2)">
+    <path d="
+      M 292.99784388160333 1180.2435568068177
+      C 272.99784388160333 625, 302.99784388160333 290.9213186299894, 362.32465206077325 240.9213186299894
+      C 431.65146023994316 178.4213186299894, 587.6367786430753 178.4213186299894, 656.9635868222452 240.9213186299894
+      C 716.2903950014152 290.9213186299894, 746.2903950014152 625, 726.2903950014152 1180.2435568068177
+      Z"
+      fill="#b6aa99" opacity="0.55"/></g>
+      
+      <path d="M 381.30867825401947 315.9213186299894
+        C 388.51603896636516 562.5, 374.1013175416738 875, 384.9123586101923 1180.2435568068177"
+        stroke="#928677" stroke-width="1.202217719051987"
+        fill="none" opacity="0.16" stroke-linecap="round"/>
+      <path d="M 460.1761829466559 315.9213186299894
+        C 482.1304255640134 562.5, 438.2219403292984 875, 471.15330425533466 1180.2435568068177"
+        stroke="#928677" stroke-width="1.5938994016498327"
+        fill="none" opacity="0.16" stroke-linecap="round"/>
+      <path d="M 548.0603935956024 315.9213186299894
+        C 544.751425978262 562.5, 551.3693612129427 875, 546.4059097869322 1180.2435568068177"
+        stroke="#928677" stroke-width="1.4806212557014078"
+        fill="none" opacity="0.16" stroke-linecap="round"/>
+      <path d="M 636.9765089820139 315.9213186299894
+        C 625.7231996739283 562.5, 648.2298182900995 875, 631.3498543279711 1180.2435568068177"
+        stroke="#928677" stroke-width="1.009064879640937"
+        fill="none" opacity="0.16" stroke-linecap="round"/>
+    </g>
+  <rect width="1000" height="1250" filter="url(#grain)"/>
+  <rect x="45" y="45" width="910" height="1160"
+    fill="none" stroke="#FAF8F5" stroke-opacity="0.5" stroke-width="1"/>
+</svg>
